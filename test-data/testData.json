@@ -1,0 +1,46 @@
+{
+  "validUsers": [
+    {
+      "email": "user1@example.com",
+      "password": "Password123!",
+      "firstName": "John",
+      "lastName": "Doe"
+    },
+    {
+      "email": "user2@example.com",
+      "password": "Password456!",
+      "firstName": "Jane",
+      "lastName": "Smith"
+    }
+  ],
+  "invalidUsers": [
+    {
+      "email": "invalid@example.com",
+      "password": "wrongpassword"
+    },
+    {
+      "email": "nonexistent@example.com",
+      "password": "Password123!"
+    }
+  ],
+  "testProducts": [
+    {
+      "id": 1,
+      "name": "Laptop",
+      "price": 999.99,
+      "description": "High-performance laptop"
+    },
+    {
+      "id": 2,
+      "name": "Mouse",
+      "price": 29.99,
+      "description": "Wireless mouse"
+    },
+    {
+      "id": 3,
+      "name": "Keyboard",
+      "price": 79.99,
+      "description": "Mechanical keyboard"
+    }
+  ]
+}
